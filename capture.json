@@ -1,0 +1,17 @@
+{
+  "request": {
+    "model": "qwen2.5:3b",
+    "system": "Emit three plain OpenUI Lang assignments exactly in this format. No fences, comments or preface. root = PrintRoom(\"PosterWrap\", sheet, street)\nsheet = PrintSheet(\"Print master\")\nstreet = StreetProof(\"Street proof\")",
+    "prompt": "Design a two-station gig-poster print proof. Name a flat editable print station and a curved street proof station. Choose concise labels. Preserve component names and references.",
+    "stream": false,
+    "options": {
+      "seed": 16,
+      "temperature": 0,
+      "num_predict": 150
+    }
+  },
+  "model": "qwen2.5:3b",
+  "created_at": "2026-12-10T16:54:33.7829551Z",
+  "response": "root = PrintRoom(\"PrintMaster\", sheet, street)\nsheet = PrintSheet(\"FlatPrint\")\nstreet = StreetProof(\"CurvedStreet\")",
+  "program": "root = PrintRoom(\"PrintMaster\", sheet, street)\nsheet = PrintSheet(\"FlatPrint\")\nstreet = StreetProof(\"CurvedStreet\")"
+}

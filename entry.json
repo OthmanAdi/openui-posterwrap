@@ -1,0 +1,18 @@
+{
+  "title": "PosterWrap",
+  "oneLine": "Wrap an original gig poster around a street column and see how much headline an approach angle hides.",
+  "hook": "Will the headline survive the pole?",
+  "howToTry": "Compare Wide and Stacked at a head-on approach, rotate the pole, then drag the poster headline toward the viewer. Switch to Window for a flat front proof.",
+  "outputs": [
+    "Editable original concert artwork",
+    "Live cylindrical and flat window proofs",
+    "Geometry-based headline coverage"
+  ],
+  "filmSteps": [
+    "Inspect the original print and its street proof",
+    "Switch from Wide to Stacked",
+    "Rotate the approach angle",
+    "Drag the headline or adjust its position",
+    "Compare with Window"
+  ]
+}
